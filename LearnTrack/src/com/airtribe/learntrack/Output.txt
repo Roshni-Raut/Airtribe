@@ -1,0 +1,955 @@
+PS C:\Users\Rohit Raut\Roshni\Airtribe-\LearnTrack\src> java com\airtribe\learntrack\ui\Main.java
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 1
+Enter Student details
+First Name: Roshni
+Last Name: Raut
+Batch: c3
+Email (Optional): 
+Student added successfully!!!
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 2
+ID: 101 | FirstName: Roshni | LastName: Raut | Email: null | Batch: c3 | Active: true
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 3
+Enter student id to search: 103
+Error: Student not found with ID: 103
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 1
+Enter Student details
+First Name: 
+Error: Invalid First name of student
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 2
+ID: 101 | FirstName: Roshni | LastName: Raut | Email: null | Batch: c3 | Active: true
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 1  
+Enter Student details
+First Name: Sumit
+Last Name: Joshi
+Batch: c4
+Email (Optional): sumit.joshi@gmail.com
+Student added successfully!!!
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 2
+ID: 101 | FirstName: Roshni | LastName: Raut | Email: null | Batch: c3 | Active: true
+ID: 102 | FirstName: Sumit | LastName: Joshi | Email: sumit.joshi@gmail.com | Batch: c4 | Active: true
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 3
+Enter student id to search: 101
+ID: 101 | FirstName: Roshni | LastName: Raut | Email: null | Batch: c3 | Active: true
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 4
+Enter Student id to deactivate: a  
+Please enter a valid number!!!
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 4
+Enter Student id to deactivate: 101
+ID: 101 | FirstName: Roshni | LastName: Raut | Email: null | Batch: c3 | Active: false
+Student: Roshni Raut is deactivated !!!
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 4
+Enter Student id to deactivate: 101
+Student: Roshni Raut is already deactivated !!!
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 5
+Enter Student id to reactivate: 101
+ID: 101 | FirstName: Roshni | LastName: Raut | Email: null | Batch: c3 | Active: true
+Student: Roshni Raut is reactivated !!!
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 6
+Enter Student id to update: 101
+Current details of student
+ID: 101 | FirstName: Roshni | LastName: Raut | Email: null | Batch: c3 | Active: true
+Now enter new details 
+First Name: Roshni
+Last Name: Rautt
+Batch: c3
+Email (Optional): 
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 2
+ID: 102 | FirstName: Sumit | LastName: Joshi | Email: sumit.joshi@gmail.com | Batch: c4 | Active: true
+ID: 101 | FirstName: Roshni | LastName: Rautt | Email: null | Batch: c3 | Active: true
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 7
+Enter Details of Course
+Name: 
+Error: Course name should not be Empty or null !!!
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 7
+Enter Details of Course
+Name: Java
+Description: Java Course for beginner
+durationInWeeks: 3
+Couse added successfully !!!
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 8
+ID: 201 | Name: Java | description: Java Course for beginner | Duration in weeks: 3 | Active: true
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 7
+Enter Details of Course
+Name: C++
+Description: C++ for beginner
+durationInWeeks: 4
+Couse added successfully !!!
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 8
+ID: 201 | Name: Java | description: Java Course for beginner | Duration in weeks: 3 | Active: true
+ID: 202 | Name: C++ | description: C++ for beginner | Duration in weeks: 4 | Active: true
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 9
+Enter Course id to search: 101
+Error: Course not found with ID: 101
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 9
+Enter Course id to search: 201
+ID: 201 | Name: Java | description: Java Course for beginner | Duration in weeks: 3 | Active: true
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 10
+Enter Course id to deactivate: 101
+Error: Course not found with ID: 101
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 10
+Enter Course id to deactivate: 201
+ID: 201 | Name: Java | description: Java Course for beginner | Duration in weeks: 3 | Active: false
+Course: Java is deactivated !!!
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 10
+Enter Course id to deactivate: 201
+Course: Java is already deactivated !!!
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 10
+Enter Course id to deactivate: 202
+ID: 202 | Name: C++ | description: C++ for beginner | Duration in weeks: 4 | Active: false
+Course: C++ is deactivated !!!
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 8
+ID: 201 | Name: Java | description: Java Course for beginner | Duration in weeks: 3 | Active: false
+ID: 202 | Name: C++ | description: C++ for beginner | Duration in weeks: 4 | Active: false
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 11
+Enter Course id to reactivate: 201
+Course: Java is already activated !!!
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 1 
+Enter Student details
+First Name: Roshni
+Last Name: Raut
+Batch: c3
+Email (Optional): 
+Student added successfully!!!
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 7
+Enter Details of Course
+Name: Java
+Description: Java for beginner
+durationInWeeks: 3
+Couse added successfully !!!
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 12
+For Enrollment Enter below details 
+Student ID: 201
+Course ID: 301
+Enter enrollment date (yyyy-MM-dd): 2026-11-10
+Error: Student not found with ID: 201
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 12
+For Enrollment Enter below details 
+Student ID: 101
+Course ID: 201
+Enter enrollment date (yyyy-MM-dd): 2026-10-10
+Error: Enrollment date cannot be in the past.
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 12
+For Enrollment Enter below details 
+Student ID: 101
+Course ID: 201
+Enter enrollment date (yyyy-MM-dd): 2026-12-26
+Successfully entrolled Student: Roshni Raut to Java course !!!
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 13
+For Student id to check enrollments
+Student ID: 101
+ID: 301 | Course ID: 201 | Student ID: 101 | Enrollment Date: 2026-12-26 | Status: ACTIVE
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 14
+Enter enrollment id to be updated: 301
+Current Enrollment:
+ID: 301 | Course ID: 201 | Student ID: 101 | Enrollment Date: 2026-12-26 | Status: ACTIVE
+Enter status (ACTIVE | COMPLETED | CANCELLED): 
+Completed
+Roshni's enrollment is updated Successfully !!!
+ID: 301 | Course ID: 201 | Student ID: 101 | Enrollment Date: 2026-12-26 | Status: COMPLETED
+
+=========== Welcome to Student Course Management System ===========
+1. Add Student
+2. View All Students
+3. Search Student
+4. Deactivate Student
+5. Reactivate Student
+6. Update Student
+
+--- Course Management ---
+7. Add Course
+8. View All Courses
+9. Search Course
+10. Deactivate Course
+11. Activate Course
+
+--- Enrollment Management ---
+12. Enroll Student
+13. View Student Enrollments
+14. Update Enrollment Status
+
+0. Exit
+
+Enter your choice: 0
+GoodBye !!!
