@@ -1,9 +1,9 @@
 package com.airtribe.learntrack.service;
 
-import com.airtribe.learntrack.entity.Enrollment;
-import com.airtribe.learntrack.entity.Student;
-import com.airtribe.learntrack.entity.Enrollment.STATUS;
 import com.airtribe.learntrack.entity.Course;
+import com.airtribe.learntrack.entity.Enrollment;
+import com.airtribe.learntrack.entity.Enrollment.STATUS;
+import com.airtribe.learntrack.entity.Student;
 import com.airtribe.learntrack.exception.EntityNotFoundException;
 import com.airtribe.learntrack.util.IdGenerator;
 import java.time.LocalDate;
@@ -11,7 +11,8 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class EnrollmentService {
-    List<Enrollment> enrollments = new ArrayList<>();
+
+    private List<Enrollment> enrollments = new ArrayList<>();
 
     private StudentService studentService;
     private CourseService courseService;
@@ -35,6 +36,9 @@ public class EnrollmentService {
         if (!course.isActive()) {
             throw new IllegalArgumentException("Cannot enroll in an inactive course.");
         }
+        if (enrollmentDate == null) {
+            throw new IllegalArgumentException("Date can not be null!!!");
+        }
 
         if (enrollmentDate.isBefore(LocalDate.now())) {
             throw new IllegalArgumentException(
@@ -55,38 +59,36 @@ public class EnrollmentService {
 
     public Enrollment getEnrollmentById(int id) {
         for (Enrollment e : enrollments) {
-            if (e.getId() == id)
+            if (e.getId() == id) {
                 return e;
+            }
         }
         throw new EntityNotFoundException("Enrollment not found: " + id);
     }
 
-    public void getEnrollmentsByStudent(int studentId) {
-        try {
-            studentService.getStudentById(studentId);
-            List<Enrollment> result = new ArrayList<>();
-            for (Enrollment enrollment : enrollments) {
-                if (enrollment.getStudentId() == studentId) {
-                    enrollment.display();
-                    result.add(enrollment);
-                }
+    public List<Enrollment> getEnrollmentsByStudent(int studentId) {
+
+        studentService.getStudentById(studentId);
+        List<Enrollment> result = new ArrayList<>();
+        for (Enrollment enrollment : enrollments) {
+            if (enrollment.getStudentId() == studentId) {
+                result.add(enrollment);
             }
-            if (result.size() == 0)
-                throw new EntityNotFoundException("No Enrollment found for Student ID: " + studentId);
-        } catch (Exception ex) {
-            throw ex;
         }
+        if (result.isEmpty()) {
+            throw new EntityNotFoundException("No Enrollment found for Student ID: " + studentId);
+        }
+        return result;
     }
 
     public void updateEnrollmentStatus(int enrollmentId, STATUS status) {
         try {
             Enrollment enrollment = getEnrollmentById(enrollmentId);
-            if(enrollment.getStatus()==status)
-                System.out.println(studentService.getStudentById(enrollment.getStudentId()).getFirstName() +"'s enrollment is already "+status+" !!!");
-            else{
+            if (enrollment.getStatus() == status) {
+                System.out.println(studentService.getStudentById(enrollment.getStudentId()).getFirstName() + "'s enrollment is already " + status + " !!!"); 
+            }else {
                 enrollment.setStatus(status);
-                System.out.println(studentService.getStudentById(enrollment.getStudentId()).getFirstName() +"'s enrollment is updated Successfully !!!");
-                getEnrollmentById(enrollmentId).display();
+                System.out.println(studentService.getStudentById(enrollment.getStudentId()).getFirstName() + "'s enrollment is updated Successfully !!!");
             }
         } catch (Exception ex) {
             throw ex;

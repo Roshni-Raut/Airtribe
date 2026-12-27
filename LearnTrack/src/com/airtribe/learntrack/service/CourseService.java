@@ -1,16 +1,13 @@
 package com.airtribe.learntrack.service;
 
 import com.airtribe.learntrack.entity.Course;
-import com.airtribe.learntrack.entity.Student;
-import com.airtribe.learntrack.util.IdGenerator;
 import com.airtribe.learntrack.exception.EntityNotFoundException;
-
+import com.airtribe.learntrack.util.IdGenerator;
 import java.util.ArrayList;
-import java.util.HashMap;
 import java.util.List;
 
 public class CourseService {
-    HashMap<Integer, Course> courseMap = new HashMap<>();
+    private List<Course> courses = new ArrayList<>();
 
     public void addCourse(String name, String description, int durationInWeeks) {
 
@@ -25,17 +22,19 @@ public class CourseService {
                 durationInWeeks,
                 true);
 
-        courseMap.put(course.getId(), course);
-        System.out.println("Couse added successfully !!!");
+        courses.add(course);
     }
 
-    public ArrayList<Course> listCourses() {
-        return new ArrayList<>(courseMap.values());
+    public List<Course> listCourses() {
+        return courses;
     }
 
     public Course getCourseById(int id) {
-        if (courseMap.containsKey(id))
-            return courseMap.get(id);
+        for(Course c : courses){
+            if(c.getId()==id){
+                return c;
+            }
+        }
 
         throw new EntityNotFoundException("Course not found with ID: " + id);
     }
@@ -47,8 +46,8 @@ public class CourseService {
             throw new IllegalArgumentException("Duration must be greater than zero.");
         }
         Course newCourse = new Course(id, name, description, duration, course.isActive());
-
-        courseMap.put(id, newCourse);
+        courses.remove(course);
+        courses.add(newCourse);
     }
 
     public void deactivateCourse(int id) {
@@ -64,7 +63,6 @@ public class CourseService {
 
     public void activateCourse(int id) {
         Course course = getCourseById(id);
-        course.setActive(true);
         if (!course.isActive()) {
             course.setActive(true);
             display(id);
@@ -75,11 +73,11 @@ public class CourseService {
     }
 
     public void displayAll() {
-        if (courseMap.size() == 0) {
+        if (courses.isEmpty()) {
             System.out.println("No Course found!!!");
             return;
         }
-        for (Course c : courseMap.values()) {
+        for (Course c : courses) {
             System.out.println(
                     "ID: " + c.getId() + " | Name: " + c.getCourseName() + " | description: " + c.getDescription()
                             + " | Duration in weeks: " + c.getDurationInWeeks() + " | Active: " + c.isActive());

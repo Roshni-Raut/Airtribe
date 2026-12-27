@@ -3,7 +3,6 @@ package com.airtribe.learntrack.service;
 import com.airtribe.learntrack.entity.Student;
 import com.airtribe.learntrack.exception.EntityNotFoundException;
 import com.airtribe.learntrack.util.IdGenerator;
-
 import java.util.ArrayList;
 import java.util.List;
 
@@ -28,10 +27,9 @@ public class StudentService {
                 true);
 
         students.add(student);
-        System.out.println("Student added successfully!!!");
     }
 
-    public void removeStudent(int id) {
+    private void removeStudent(int id) {
         try {
             Student s = getStudentById(id);
             students.remove(s);
@@ -51,9 +49,9 @@ public class StudentService {
     }
 
     public List<Student> listStudents() {
-        if (students.size() == 0)
+        if (students.isEmpty())
             System.out.println("No Student registered");
-        return students;
+        return new ArrayList<>(students);
 
     }
 
@@ -61,7 +59,6 @@ public class StudentService {
         Student student = getStudentById(id);
         if (student.isActive()) {
             student.setActive(false);
-            display(id);
             System.out.println(student.getDisplayName() + " is deactivated !!!");
         } else {
             System.out.println(student.getDisplayName() + " is already deactivated !!!");
@@ -72,28 +69,14 @@ public class StudentService {
         Student student = getStudentById(id);
         if (!student.isActive()) {
             student.setActive(true);
-            display(id);
             System.out.println(student.getDisplayName() + " is reactivated !!!");
         } else {
             System.out.println(student.getDisplayName() + " is already activated !!!");
         }
     }
 
-    public void displayAll() {
-        if (students.size() == 0) {
-            System.out.println("No Student found!!!");
-            return;
-        }
-        for (Student s : students) {
-            System.out.println(
-                    "ID: " + s.getId() + " | FirstName: " + s.getFirstName() + " | LastName: " + s.getLastName()
-                            + " | Email: " + s.getEmail() + " | Batch: " + s.getBatch() + " | Active: " + s.isActive());
-        }
+    public List<Student> getAllStudents(){
+        return students;
     }
 
-    public void display(int id) {
-        Student s = getStudentById(id);
-        System.out.println("ID: " + s.getId() + " | FirstName: " + s.getFirstName() + " | LastName: " + s.getLastName()
-                + " | Email: " + s.getEmail() + " | Batch: " + s.getBatch() + " | Active: " + s.isActive());
-    }
 }

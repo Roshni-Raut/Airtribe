@@ -45,10 +45,4 @@ public class Enrollment {
         this.status = status;
     }
 
-    public void display() {
-        System.out.println(
-                "ID: " + id + " | Course ID: " + courseId + " | Student ID: " + studentId
-                        + " | Enrollment Date: " + enrollmentDate + " | Status: " + status);
-
-    }
 }

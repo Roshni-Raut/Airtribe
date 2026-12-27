@@ -20,6 +20,10 @@ public class Student extends Person {
     public String getBatch(){
         return batch;
     }
+
+    public void setBatch(String batch){
+        this.batch=batch;
+    }
     
     public boolean isActive(){
         return active;

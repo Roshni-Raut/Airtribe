@@ -1,25 +1,24 @@
 package com.airtribe.learntrack.ui;
 
-import java.time.LocalDate;
-import java.util.InputMismatchException;
-import java.util.Scanner;
-
-import com.airtribe.learntrack.entity.Student;
-import com.airtribe.learntrack.entity.Enrollment.STATUS;
-import com.airtribe.learntrack.entity.Course;
 import com.airtribe.learntrack.entity.Enrollment;
-import com.airtribe.learntrack.service.StudentService;
-
+import com.airtribe.learntrack.entity.Enrollment.STATUS;
+import com.airtribe.learntrack.entity.Student;
 import com.airtribe.learntrack.exception.InvalidInputException;
-
 import com.airtribe.learntrack.service.CourseService;
 import com.airtribe.learntrack.service.EnrollmentService;
+import com.airtribe.learntrack.service.StudentService;
+import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.InputMismatchException;
+import java.util.List;
+import java.util.Scanner;
 
 public class Main {
-    public static Scanner scanner = new Scanner(System.in);
-    public static StudentService ss = new StudentService();
-    public static CourseService cs = new CourseService();
-    public static EnrollmentService es = new EnrollmentService(ss, cs);
+
+    private final static Scanner scanner = new Scanner(System.in);
+    private final static StudentService ss = new StudentService();
+    private final static CourseService cs = new CourseService();
+    private final static EnrollmentService es = new EnrollmentService(ss, cs);
 
     public static void main(String[] args) {
         boolean isrunning = true;
@@ -51,7 +50,7 @@ public class Main {
                 int choice = scanner.nextInt();
                 scanner.nextLine();
                 switch (choice) {
-                    case 0: 
+                    case 0:
                         System.out.println("GoodBye !!!");
                         isrunning = false;
                         break;
@@ -60,29 +59,37 @@ public class Main {
                         System.out.println("Enter Student details");
                         System.out.print("First Name: ");
                         String fname = scanner.nextLine();
-                        if (fname.isBlank() || fname.isEmpty())
+                        if (fname.isBlank() || fname.isEmpty()) {
                             throw new InvalidInputException("Invalid First name of student");
+                        }
                         System.out.print("Last Name: ");
                         String lname = scanner.nextLine();
-                        if (lname.isBlank() || lname.isEmpty())
+                        if (lname.isBlank() || lname.isEmpty()) {
                             throw new InvalidInputException("Invalid Last name of student");
+                        }
                         System.out.print("Batch: ");
                         String batch = scanner.nextLine();
-                        if (batch.isBlank() || batch.isEmpty())
+                        if (batch.isBlank() || batch.isEmpty()) {
                             throw new InvalidInputException("Batch name should not be Empty or null !!!");
+                        }
                         System.out.print("Email (Optional): ");
                         String email = scanner.nextLine();
                         ss.addStudent(fname, lname, batch, email);
+                        System.out.println("Student added successfully!!!");
                         break;
 
                     case 2:
-                        ss.displayAll();
+                        List<Student> students = ss.getAllStudents();
+                        if (students.size() != 0) {
+                            displayStudents(students);
+                        }
                         break;
 
                     case 3:
                         System.out.print("Enter student id to search: ");
                         int studentId = scanner.nextInt();
-                        ss.display(studentId);
+                        Student student = ss.getStudentById(studentId);
+                        displayStudents(new ArrayList<>(List.of(student)));
                         break;
 
                     case 4:
@@ -103,20 +110,23 @@ public class Main {
                         scanner.nextLine();
                         Student studentOld = ss.getStudentById(studentId);
                         System.out.println("Current details of student");
-                        ss.display(studentId);
+                        displayStudents(new ArrayList<>(List.of(studentOld)));
                         System.out.println("Now enter new details ");
                         System.out.print("First Name: ");
                         fname = scanner.nextLine();
-                        if (fname.isBlank() || fname.isEmpty())
+                        if (fname.isBlank() || fname.isEmpty()) {
                             throw new InvalidInputException("Invalid First name of student");
+                        }
                         System.out.print("Last Name: ");
                         lname = scanner.nextLine();
-                        if (lname.isBlank() || lname.isEmpty())
+                        if (lname.isBlank() || lname.isEmpty()) {
                             throw new InvalidInputException("Invalid Last name of student");
+                        }
                         System.out.print("Batch: ");
                         batch = scanner.nextLine();
-                        if (batch.isBlank() || batch.isEmpty())
+                        if (batch.isBlank() || batch.isEmpty()) {
                             throw new InvalidInputException("Batch name should not be Empty or null !!!");
+                        }
                         System.out.print("Email (Optional): ");
                         email = scanner.nextLine();
                         Student s = new Student(studentId, fname, lname, batch, email, studentOld.isActive());
@@ -126,13 +136,15 @@ public class Main {
                         System.out.println("Enter Details of Course");
                         System.out.print("Name: ");
                         String courseName = scanner.nextLine();
-                        if (courseName.isBlank() || courseName.isEmpty())
+                        if (courseName.isBlank() || courseName.isEmpty()) {
                             throw new InvalidInputException("Course name should not be Empty or null !!!");
+                        }
                         System.out.print("Description: ");
                         String description = scanner.nextLine();
                         System.out.print("durationInWeeks: ");
                         int durationInWeeks = scanner.nextInt();
                         cs.addCourse(courseName, description, durationInWeeks);
+                        System.out.println("Couse added successfully !!!");
                         break;
 
                     case 8:
@@ -173,7 +185,12 @@ public class Main {
                         System.out.println("For Student id to check enrollments");
                         System.out.print("Student ID: ");
                         studentId = scanner.nextInt();
-                        es.getEnrollmentsByStudent(studentId);
+                        List<Enrollment> enrollmentlist = es.getEnrollmentsByStudent(studentId);
+                        if (enrollmentlist.size() != 0) {
+                            for (Enrollment e : enrollmentlist) {
+                                displayEnrollment(e);
+                            }
+                        }
                         break;
 
                     case 14:
@@ -181,18 +198,19 @@ public class Main {
                         int enrollmentId = scanner.nextInt();
                         Enrollment e = es.getEnrollmentById(enrollmentId);
                         System.out.println("Current Enrollment:");
-                        e.display();
+                        displayEnrollment(e);
                         scanner.nextLine();
                         System.out.print("Enter status (ACTIVE | COMPLETED | CANCELLED): ");
                         String status = scanner.nextLine().trim();
-                        if (status.equalsIgnoreCase("ACTIVE"))
-                            es.updateEnrollmentStatus(enrollmentId, STATUS.ACTIVE);
-                        else if (status.equalsIgnoreCase("COMPLETED"))
-                            es.updateEnrollmentStatus(enrollmentId, STATUS.COMPLETED);
-                        else if (status.equalsIgnoreCase("CANCELLED"))
-                            es.updateEnrollmentStatus(enrollmentId, STATUS.CANCELLED);
-                        else
+                        if (status.equalsIgnoreCase("ACTIVE")) {
+                            es.updateEnrollmentStatus(enrollmentId, STATUS.ACTIVE); 
+                        }else if (status.equalsIgnoreCase("COMPLETED")) {
+                            es.updateEnrollmentStatus(enrollmentId, STATUS.COMPLETED); 
+                        }else if (status.equalsIgnoreCase("CANCELLED")) {
+                            es.updateEnrollmentStatus(enrollmentId, STATUS.CANCELLED); 
+                        }else {
                             throw new InvalidInputException("Invalid status !!!");
+                        }
                         break;
 
                     default:
@@ -207,5 +225,30 @@ public class Main {
                 System.out.println("Exception occurred: " + e.getMessage());
             }
         }
+    }
+
+    public static void displayStudents(List<Student> students) {
+        if (students.size() == 0) {
+            System.out.println("No Student found!!!");
+            return;
+        }
+        for (Student s : students) {
+            if (s.getEmail().isEmpty()) {
+                System.out.println(
+                        "ID: " + s.getId() + " | FirstName: " + s.getFirstName() + " | LastName: " + s.getLastName()
+                        + " | Batch: " + s.getBatch() + " | Active: " + s.isActive()); 
+            }else {
+                System.out.println(
+                        "ID: " + s.getId() + " | FirstName: " + s.getFirstName() + " | LastName: " + s.getLastName()
+                        + " | Email: " + s.getEmail() + " | Batch: " + s.getBatch() + " | Active: " + s.isActive());
+            }
+        }
+    }
+
+    public static void displayEnrollment(Enrollment e) {
+        System.out.println(
+                "ID: " + e.getId() + " | Course ID: " + e.getCourseId() + " | Student ID: " + e.getStudentId()
+                + " | Enrollment Date: " + e.getEnrollmentDate() + " | Status: " + e.getStatus());
+
     }
 }

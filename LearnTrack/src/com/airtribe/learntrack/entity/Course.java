@@ -22,13 +22,22 @@ public class Course {
     public String getCourseName(){
         return courseName;
     }
+    public void setCourseName(String courseName){
+        this.courseName=courseName;
+    }
 
     public String getDescription(){
         return description;
     }
+    public void setDescription(String description){
+        this.description=description;
+    }
 
     public int getDurationInWeeks(){
         return durationInWeeks;
+    }
+     public void setDurationInWeeks(){
+        this.durationInWeeks=durationInWeeks;
     }
 
     public boolean isActive(){
